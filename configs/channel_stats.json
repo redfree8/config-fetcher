@@ -1,23 +1,23 @@
 {
-  "timestamp": "2026-12-17T01:25:21.427484+00:00",
+  "timestamp": "2026-12-17T08:07:53.867449+00:00",
   "channels": [
     {
       "url": "https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/refs/heads/main/configs/proxy_configs.txt",
       "enabled": true,
       "metrics": {
-        "total_configs": 613866,
-        "valid_configs": 490,
-        "unique_configs": 490,
-        "avg_response_time": 0.14,
+        "total_configs": 637596,
+        "valid_configs": 487,
+        "unique_configs": 487,
+        "avg_response_time": 0.05,
         "success_count": 1,
         "fail_count": 0,
-        "overall_score": 74.81,
-        "last_success": "2026-12-17T01:16:45.771108+00:00",
+        "overall_score": 74.94,
+        "last_success": "2026-12-17T07:59:15.765116+00:00",
         "protocol_counts": {
           "wireguard://": 0,
           "hysteria2://": 85,
           "vless://": 0,
-          "vmess://": 395,
+          "vmess://": 392,
           "ss://": 0,
           "trojan://": 10,
           "tuic://": 0
@@ -77,11 +77,11 @@
         "total_configs": 72900,
         "valid_configs": 176,
         "unique_configs": 176,
-        "avg_response_time": 0.28,
+        "avg_response_time": 0.01,
         "success_count": 1,
         "fail_count": 0,
-        "overall_score": 74.64,
-        "last_success": "2026-12-17T01:22:34.223004+00:00",
+        "overall_score": 75.05,
+        "last_success": "2026-12-17T08:05:06.637640+00:00",
         "protocol_counts": {
           "wireguard://": 0,
           "hysteria2://": 0,
