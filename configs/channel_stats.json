@@ -1,25 +1,25 @@
 {
-  "timestamp": "2026-12-23T20:49:28.929326+00:00",
+  "timestamp": "2026-12-24T13:42:44.371517+00:00",
   "channels": [
     {
       "url": "https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/refs/heads/main/configs/proxy_configs.txt",
       "enabled": true,
       "metrics": {
-        "total_configs": 2851026,
-        "valid_configs": 1087,
-        "unique_configs": 1087,
-        "avg_response_time": 0.05,
+        "total_configs": 4345134,
+        "valid_configs": 1498,
+        "unique_configs": 1498,
+        "avg_response_time": 0.03,
         "success_count": 1,
         "fail_count": 0,
-        "overall_score": 74.94,
-        "last_success": "2026-12-23T20:41:02.855019+00:00",
+        "overall_score": 74.96,
+        "last_success": "2026-12-24T13:34:20.393655+00:00",
         "protocol_counts": {
           "wireguard://": 0,
-          "hysteria2://": 85,
+          "hysteria2://": 101,
           "vless://": 0,
-          "vmess://": 992,
+          "vmess://": 1381,
           "ss://": 0,
-          "trojan://": 10,
+          "trojan://": 16,
           "tuic://": 0
         }
       }
@@ -74,18 +74,18 @@
       "url": "https://raw.githubusercontent.com/liketolivefree/kobabi/main/sub.txt",
       "enabled": true,
       "metrics": {
-        "total_configs": 32761,
-        "valid_configs": 94,
-        "unique_configs": 94,
-        "avg_response_time": 0.02,
+        "total_configs": 7744,
+        "valid_configs": 59,
+        "unique_configs": 59,
+        "avg_response_time": 0.03,
         "success_count": 1,
         "fail_count": 0,
-        "overall_score": 75.04,
-        "last_success": "2026-12-23T20:46:41.694170+00:00",
+        "overall_score": 75.14,
+        "last_success": "2026-12-24T13:39:57.183807+00:00",
         "protocol_counts": {
           "wireguard://": 0,
           "hysteria2://": 0,
-          "vless://": 94,
+          "vless://": 59,
           "vmess://": 0,
           "ss://": 0,
           "trojan://": 0,
